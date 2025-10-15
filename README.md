@@ -44,14 +44,14 @@ A query resultou na criação de uma tabela final que atribui cada cliente a um 
 -   **Clientes em Risco:** Clientes que costumavam comprar com frequência mas não o fazem há algum tempo.
 -   **Hibernando (Dormant):** Clientes que não compram há muito tempo e estão "perdidos".
 
-| Segmento 		| Número de Clientes |
-| :--- | :--- |
-Precisam de Atenção           18815
-Clientes Leais                18736
-Campeões                      15346
-Clientes em Risco             14542
-Novos Clientes Promissores    14396
-Hibernando (Dormant)          11522
+| Segmento                  | Número de Clientes |
+| :------------------------ | :----------------- |
+| Precisam de Atenção       | 18815              |
+| Clientes Leais            | 18736              |
+| Campeões                  | 15346              |
+| Clientes em Risco         | 14542              |
+| Novos Clientes Promissores| 14396              |
+| Hibernando (Inativos)     | 11522              |
 
 ---
 
@@ -60,4 +60,5 @@ Hibernando (Dormant)          11522
 1.  Clone este repositório.
 2.  Certifique-se de ter o Python e as bibliotecas Pandas e Jupyter instaladas.
 3.  Coloque os arquivos `.csv` do dataset da Olist na mesma pasta.
+
 4.  Abra e execute o Jupyter Notebook `analise_rfm_sql.ipynb`.
